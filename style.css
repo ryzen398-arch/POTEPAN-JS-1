@@ -1,0 +1,21 @@
+.timerscreen {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+}
+
+.timerbtn {
+    margin-top: 10px;
+}
+
+.startbtn {
+    padding: 20px;
+}
+
+.stopbtn {
+    padding: 20px;
+}
+
+.resetbtn {
+    padding: 20px;
+}
